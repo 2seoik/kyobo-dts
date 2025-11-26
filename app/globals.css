@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 커스텀 기본 스타일 */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-gray-900;
+  }
+  
+  /* 스크롤바 스타일링 */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gradient-to-b from-purple-400 to-pink-400 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply from-purple-500 to-pink-500;
+  }
+}
+
+/* 커스텀 컴포넌트 스타일 */
+@layer components {
+  /* 글래스모피즘 카드 */
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md rounded-2xl shadow-card border border-white/50;
+  }
+  
+  /* 그라데이션 텍스트 */
+  .gradient-text {
+    @apply bg-gradient-to-r from-purple-600 via-pink-500 to-purple-600 bg-clip-text text-transparent;
+  }
+  
+  /* 프라이머리 버튼 */
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500 rounded-full text-white font-semibold shadow-button hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300;
+  }
+  
+  /* 세컨더리 버튼 */
+  .btn-secondary {
+    @apply px-6 py-3 rounded-full border-2 border-gray-800 text-gray-800 font-semibold hover:bg-gray-800 hover:text-white transition-all duration-300;
+  }
+  
+  /* 민트 버튼 */
+  .btn-mint {
+    @apply px-6 py-3 bg-gradient-to-r from-teal-500 to-cyan-500 rounded-full text-white font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300;
+  }
+  
+  /* 섹션 타이틀 */
+  .section-title {
+    @apply text-3xl lg:text-4xl font-bold text-center;
+  }
+  
+  /* 섹션 서브타이틀 */
+  .section-subtitle {
+    @apply text-lg text-gray-600 text-center mt-4;
+  }
+  
+  /* 호버 카드 효과 */
+  .hover-card {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  /* 태그/배지 스타일 */
+  .tag {
+    @apply px-3 py-1 rounded-full text-xs font-semibold;
+  }
+  
+  .tag-purple {
+    @apply bg-purple-100 text-purple-700;
+  }
+  
+  .tag-pink {
+    @apply bg-pink-100 text-pink-700;
+  }
+  
+  .tag-mint {
+    @apply bg-teal-100 text-teal-700;
+  }
+}
+
+/* 커스텀 유틸리티 */
+@layer utilities {
+  /* 홀로그램 효과 */
+  .hologram {
+    background: linear-gradient(
+      135deg,
+      rgba(168, 85, 247, 0.2) 0%,
+      rgba(236, 72, 153, 0.2) 25%,
+      rgba(34, 211, 238, 0.2) 50%,
+      rgba(168, 85, 247, 0.2) 75%,
+      rgba(236, 72, 153, 0.2) 100%
+    );
+    background-size: 200% 200%;
+    animation: hologram 4s ease infinite;
+  }
+  
+  @keyframes hologram {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  
+  /* 그라데이션 보더 */
+  .gradient-border {
+    position: relative;
+    background: white;
+    border-radius: 1rem;
+  }
+  
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(135deg, #a855f7, #ec4899, #22d3ee);
+    border-radius: inherit;
+    z-index: -1;
+  }
+  
+  /* 플로팅 애니메이션 */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-float-delayed {
+    animation: float 6s ease-in-out 2s infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  /* 쉬머 효과 */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+  
+  /* 텍스트 그림자 효과 */
+  .text-shadow {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* 반응형 폰트 크기 조정 */
+@media (max-width: 640px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1025px) {
+  html {
+    font-size: 16px;
+  }
+}
