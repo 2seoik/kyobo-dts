@@ -1,0 +1,284 @@
+/* page motion */
+
+/* kv__wrap fade in animation */
+.kv-fade-in {
+  opacity: 0;
+  transform: scale(1.05);
+  filter: blur(3px);
+  animation: kvFadeIn 1.2s ease-out forwards;
+}
+
+@keyframes kvFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(1.05);
+    filter: blur(3px);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.02);
+    filter: blur(1.5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+}
+
+/* Presentation Object Animations */
+.presentationWrap .object01 {
+  animation: swingLeftRight 3s linear infinite;
+  transform-origin: bottom right;
+  will-change: transform;
+}
+
+@keyframes swingLeftRight {
+  0% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateX(0) rotate(-4deg);
+  }
+  50% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  75% {
+    transform: translateX(0) rotate(4deg);
+  }
+  100% {
+    transform: translateX(0px) rotate(0deg);
+  }
+}
+
+.presentationWrap .object02 .robot {
+  animation: floatUpDown 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.presentationWrap .object02 .brain {
+  animation: floatUpDown 4s ease-in-out infinite 0.5s;
+  will-change: transform;
+}
+
+@keyframes floatUpDown {
+  0% {
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-6px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  75% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Process Object Floating Animation */
+.processWrap .object {
+  animation: floatAnimation 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes floatAnimation {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-6px) rotate(0.5deg);
+  }
+  40% {
+    transform: translateY(-12px) rotate(0deg);
+  }
+  60% {
+    transform: translateY(-8px) rotate(-0.5deg);
+  }
+  80% {
+    transform: translateY(-4px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+.add-upscroll:not(.play-mo) {transform:translateY(70px) ;opacity:0;}
+.play-mo.add-upscroll ,.play-mo .add-upscroll {animation: add-upscroll 0.7s 0s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay10 ,.play-mo .add-upscroll.delay10 {animation: add-upscroll 0.8s 0.1s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay20 ,.play-mo .add-upscroll.delay20 {animation: add-upscroll 0.8s 0.2s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay30 ,.play-mo .add-upscroll.delay30 {animation: add-upscroll 0.8s 0.3s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay40 ,.play-mo .add-upscroll.delay40 {animation: add-upscroll 0.8s 0.4s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay50 ,.play-mo .add-upscroll.delay50 {animation: add-upscroll 0.8s 0.5s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay60 ,.play-mo .add-upscroll.delay60 {animation: add-upscroll 0.8s 0.6s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay70 ,.play-mo .add-upscroll.delay70 {animation: add-upscroll 0.8s 0.7s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-upscroll.delay80 ,.play-mo .add-upscroll.delay80 {animation: add-upscroll 0.8s 0.8s ease-in-out;animation-fill-mode: both;}
+@keyframes add-upscroll {
+	0%		{transform:translateY(70px);opacity:0;}
+	100%	{transform: translateY(0px);opacity:1;}
+}
+
+.add-downscroll:not(.play-mo) {transform:translateY(-70px) ;opacity:0;}
+.play-mo.add-downscroll ,.play-mo .add-downscroll {animation: add-downscroll 0.7s 0.0s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay10 ,.play-mo .add-downscroll.delay10 {animation: add-downscroll 0.7s 0.1s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay20 ,.play-mo .add-downscroll.delay20 {animation: add-downscroll 0.7s 0.2s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay30 ,.play-mo .add-downscroll.delay30 {animation: add-downscroll 0.7s 0.3s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay40 ,.play-mo .add-downscroll.delay40 {animation: add-downscroll 0.7s 0.4s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay50 ,.play-mo .add-downscroll.delay50 {animation: add-downscroll 0.7s 0.5s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay60 ,.play-mo .add-downscroll.delay60 {animation: add-downscroll 0.7s 0.6s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay70 ,.play-mo .add-downscroll.delay70 {animation: add-downscroll 0.7s 0.7s ease-in-out;animation-fill-mode: both;}
+.play-mo.add-downscroll.delay80 ,.play-mo .add-downscroll.delay80 {animation: add-downscroll 0.7s 0.8s ease-in-out;animation-fill-mode: both;}
+
+@keyframes add-downscroll {
+	0%		{transform: translateY(-70px) ;opacity:0;}
+	100%	{transform: translateY(0px);opacity:1;}
+}
+
+header.show {animation: showMenu 0.3s ease-out;animation-fill-mode: both;}
+@keyframes showMenu {
+
+	100%{
+		opacity:1;
+		top:0px;
+	}
+
+}
+
+.centerAni {
+    transform-origin: center center;
+	}
+.rightorg {
+    transform-origin: right center;
+	}
+
+.add-qzoom:not(.play-mo) {transform:scale(0) ;opacity:0;}
+.play-mo.add-qzoom ,.play-mo .add-qzoom {animation: add-qzoom 0.7s 0.0s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay10 ,.play-mo .add-qzoom.delay10 {animation: add-qzoom 0.7s 0.1s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay20 ,.play-mo .add-qzoom.delay20 {animation: add-qzoom 0.7s 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay30 ,.play-mo .add-qzoom.delay30 {animation: add-qzoom 0.7s 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay40 ,.play-mo .add-qzoom.delay40 {animation: add-qzoom 0.7s 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay50 ,.play-mo .add-qzoom.delay50 {animation: add-qzoom 0.7s 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay60 ,.play-mo .add-qzoom.delay60 {animation: add-qzoom 0.7s 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay70 ,.play-mo .add-qzoom.delay70 {animation: add-qzoom 0.7s 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+.play-mo.add-qzoom.delay80 ,.play-mo .add-qzoom.delay80 {animation: add-qzoom 0.7s 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);animation-fill-mode: both;}
+
+@keyframes add-qzoom {
+	0%		{transform: scale(0);opacity:0.5;}
+	100%	{transform: scale(1);opacity:1;}
+}
+
+@keyframes scrollAni {
+	0%{transform:  translateY(10px);}
+	100%{transform: translateY(0px);}
+}
+
+.heartbeat {animation: heartbeat 3s 1s ease-in-out infinite both;}
+.heartbeat.delay10 {animation: heartbeat 2.5s 0.2s ease-in-out infinite both;}
+.heartbeat.delay20 {animation: heartbeat 2.5s 2s ease-in-out infinite both;}
+
+.obj-round01 {animation:moveAni 3s linear alternate infinite;z-index:9;}
+.obj-round02 {animation:moveAni1 5s 0.5s linear alternate infinite;transform-origin:center bottom;}
+/* .motion-keyvisual {animation:machine 1.2s 0.5s cubic-bezier(0.22, 0.08, 0.1, 1) both;} */
+
+ @keyframes heartbeat {
+  from {
+    transform: scale(1);
+    transform-origin: center center;
+    animation-timing-function: ease-out;
+  }
+  10% {
+    transform: scale(0.8);
+    animation-timing-function: ease-in;
+  }
+  17% {
+    transform: scale(0.99);
+    animation-timing-function: ease-out;
+  }
+  33% {
+    transform: scale(0.95);
+    animation-timing-function: ease-in;
+  }
+  45% {
+    transform: scale(1.2);
+    animation-timing-function: ease-out;
+  }
+}
+
+
+@keyframes moveAni {
+	0%		{transform: scale(0.9);}
+  30%	{transform: scale(1);}
+  70%	{transform: scale(0.95);}
+	100%	{transform: scale(1.03);}
+}
+
+@keyframes moveAni1 {
+	0%		{transform: scale(1);}
+  30%	{transform: scale(1.1);}
+  70%	{transform: scale(0.95);}
+	100%	{transform: scale(1.05);}
+}
+
+@keyframes jump {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+
+.process__list li:not(.play-mo) {opacity:0;}
+.play-mo.process__list li:nth-of-type(1),
+.play-mo .process__list li:nth-of-type(1) {animation: bg_down 1.0s  ease-out  both;}
+.play-mo.process__list li:nth-of-type(2),
+.play-mo .process__list li:nth-of-type(2) {animation: bg_down 1.0s  0.2s ease-out  both;}
+.play-mo.process__list li:nth-of-type(3),
+.play-mo .process__list li:nth-of-type(3) {animation: bg_down 1.0s  0.4s ease-out  both;}
+.play-mo.process__list li:nth-of-type(4),
+.play-mo .process__list li:nth-of-type(4) {animation: bg_down 1.0s  0.6s ease-out  both;}
+.play-mo.process__list li:nth-of-type(5),
+.play-mo .process__list li:nth-of-type(5) {animation: bg_down 1.0s  0.8s ease-out  both;}
+  
+@keyframes bg_down {
+  0% {
+		opacity:0;
+    transform: translateX(30px);
+  }
+  100% {
+		opacity:1;
+    transform: translateX(0px);
+  }
+}
+
+@keyframes rotateAni {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* Student Review Object Code Blinking Animation */
+.studentReviewWrap .object .code {
+  animation: codeBlink 2s ease-in-out infinite;
+  will-change: opacity;
+}
+
+@keyframes codeBlink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}

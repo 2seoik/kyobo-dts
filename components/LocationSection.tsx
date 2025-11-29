@@ -2,11 +2,13 @@
 
 import React from "react";
 
+// TODO : 좌우 슬라이드로 변경필요
 const LocationSection: React.FC = () => {
   const facilityImages = [
-    { id: 1, alt: "교육장 전경 1" },
-    { id: 2, alt: "교육장 전경 2" },
-    { id: 3, alt: "교육장 전경 3" },
+    { id: 1, alt: "교육장 전경 1", src: "slide_place_01.jpg" },
+    { id: 2, alt: "교육장 전경 2", src: "slide_place_02.jpg" },
+    { id: 3, alt: "교육장 전경 3", src: "slide_place_03.jpg" },
+    // { id: 4, alt: "교육장 전경 4", img: "slide_place_04.png" },
   ];
 
   return (
@@ -18,23 +20,29 @@ const LocationSection: React.FC = () => {
             <span className="text-green-600">교육장소</span>
           </h2>
           <p className="mt-4 text-gray-600">
-            서울역에서 도보 1분, 가산디지털단지역 도심, 대기업들의 교통비적인 곳 갈린
-            <br />
-            전산대한 함니갑니다
+            신촌역에서 도보 1분 거리에 위치한 GSC 신촌센터는 교육에 몰입할 수
+            있는 최상의 환경을 제공합니다.
           </p>
         </div>
 
         {/* 시설 이미지 갤러리 */}
         <div className="grid md:grid-cols-3 gap-6 mb-12 max-w-5xl mx-auto">
-          {facilityImages.map((image) => (
-            <div
-              key={image.id}
-              className="aspect-video bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl overflow-hidden shadow-card hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
-            >
-              <div className="w-full h-full flex items-center justify-center">
-                <div className="text-center">
+          {facilityImages.map((image) => {
+            return (
+              <div
+                key={image.id}
+                className="aspect-video bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl overflow-hidden shadow-card hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+              >
+                <div className="w-full h-full flex items-center justify-center">
+                  <img src={`/asset/images/${image.src}`} alt={image.alt} />
+                  {/* <div className="text-center">
                   <div className="w-16 h-16 bg-white/80 rounded-2xl flex items-center justify-center mx-auto mb-2">
-                    <svg className="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-8 h-8 text-gray-400"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -44,10 +52,11 @@ const LocationSection: React.FC = () => {
                     </svg>
                   </div>
                   <p className="text-sm text-gray-500">{image.alt}</p>
+                </div> */}
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* 지도 및 위치 정보 */}
@@ -58,18 +67,30 @@ const LocationSection: React.FC = () => {
               <div className="w-full h-full flex items-center justify-center p-8">
                 <div className="text-center">
                   <div className="w-20 h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
-                    <svg className="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-10 h-10 text-green-500"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         strokeWidth={2}
                         d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
                       />
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
                     </svg>
                   </div>
                   <p className="text-gray-600 font-medium">지도 영역</p>
-                  <p className="text-sm text-gray-400 mt-1">카카오맵 / 네이버맵</p>
+                  <p className="text-sm text-gray-400 mt-1">
+                    카카오맵 / 네이버맵
+                  </p>
                 </div>
               </div>
             </div>
@@ -78,7 +99,12 @@ const LocationSection: React.FC = () => {
             <div className="bg-white rounded-2xl p-8 shadow-card border border-gray-100">
               <h3 className="text-xl font-bold text-gray-800 mb-6 flex items-center gap-2">
                 <span className="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center">
-                  <svg className="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg
+                    className="w-5 h-5 text-green-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -94,26 +120,43 @@ const LocationSection: React.FC = () => {
                 {/* 주소 */}
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5 text-purple-600"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         strokeWidth={2}
                         d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
                       />
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                      />
                     </svg>
                   </div>
                   <div>
                     <p className="text-sm text-gray-500 mb-1">주소</p>
-                    <p className="text-gray-800 font-medium">서울특별시 서초구 / 헤리스 8,1 GMG 아이랜드</p>
+                    <p className="text-gray-800 font-medium">
+                      서울시 서대문구 연세로 8-1, 버티고 빌딩 11층
+                    </p>
                   </div>
                 </div>
 
                 {/* 전화 */}
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 bg-pink-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <svg className="w-5 h-5 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5 text-pink-600"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -124,14 +167,19 @@ const LocationSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-500 mb-1">전화</p>
-                    <p className="text-gray-800 font-medium">070-0000-0000</p>
+                    <p className="text-gray-800 font-medium">010-4066-2473</p>
                   </div>
                 </div>
 
                 {/* 이메일 */}
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 bg-teal-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <svg className="w-5 h-5 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5 text-teal-600"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -142,14 +190,21 @@ const LocationSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-sm text-gray-500 mb-1">이메일</p>
-                    <p className="text-gray-800 font-medium">testschool@testcompaney.net</p>
+                    <p className="text-gray-800 font-medium">
+                      kyobodtschool@gscampus.net
+                    </p>
                   </div>
                 </div>
               </div>
 
               {/* 길찾기 버튼 */}
               <button className="mt-8 w-full py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white font-semibold rounded-xl hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg
+                  className="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
                   <path
                     strokeLinecap="round"
                     strokeLinejoin="round"

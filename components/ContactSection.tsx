@@ -20,24 +20,34 @@ const ContactSection: React.FC = () => {
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         strokeWidth={2}
-                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                        d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
                       />
                     </svg>
                   </div>
                   <div>
-                    <p className="text-white/70 text-sm">이메일</p>
-                    <p className="font-medium">testschool@testcompany.net</p>
+                    <p className="text-white/70 text-sm">기관</p>
+                    <p className="font-medium">교보DTS DTSchool 운영사무국</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -48,24 +58,29 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-white/70 text-sm">전화</p>
-                    <p className="font-medium">070-0000-0000</p>
+                    <p className="font-medium">010-4066-2473</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
                         strokeWidth={2}
-                        d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                       />
                     </svg>
                   </div>
                   <div>
-                    <p className="text-white/70 text-sm">담당</p>
-                    <p className="font-medium">testschool@testcompany.net</p>
+                    <p className="text-white/70 text-sm">이메일</p>
+                    <p className="font-medium">kyobodtschool@gscampus.net</p>
                   </div>
                 </div>
               </div>
@@ -73,7 +88,12 @@ const ContactSection: React.FC = () => {
               {/* 장식 이미지 */}
               <div className="mt-6 flex justify-end">
                 <div className="w-24 h-24 bg-white/10 rounded-2xl flex items-center justify-center">
-                  <svg className="w-12 h-12 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg
+                    className="w-12 h-12 text-white/60"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -93,12 +113,19 @@ const ContactSection: React.FC = () => {
             <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full translate-y-1/2 -translate-x-1/2" />
 
             <div className="relative z-10">
-              <h3 className="text-2xl font-bold mb-6">내일배움카드 관련 문의</h3>
+              <h3 className="text-2xl font-bold mb-6">
+                내일배움카드 관련 문의
+              </h3>
 
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -109,13 +136,18 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-white/70 text-sm">기관</p>
-                    <p className="font-medium">한국산업인력공단(HRD-Net)</p>
+                    <p className="font-medium">㈜ 한국능률협회컨설팅 (KMAC)</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -126,13 +158,18 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-white/70 text-sm">전화</p>
-                    <p className="font-medium">0000</p>
+                    <p className="font-medium">02-3786-0715</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
                       <path
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -143,19 +180,31 @@ const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-white/70 text-sm">이메일</p>
-                    <p className="font-medium">testschool@testcompany.net</p>
+                    <p className="font-medium">kdt@kmac.co.kr</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center">
-                    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    <svg
+                      className="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
                     </svg>
                   </div>
                   <div>
                     <p className="text-white/70 text-sm">운영시간</p>
-                    <p className="font-medium">평일 09:00 ~ 21:00 (점심시간 제외)</p>
+                    <p className="font-medium">
+                      문의시간 | 평일 09:00 ~ 17:00 (점심시간 제외)
+                    </p>
                   </div>
                 </div>
               </div>
@@ -163,7 +212,12 @@ const ContactSection: React.FC = () => {
               {/* 장식 이미지 */}
               <div className="mt-6 flex justify-end">
                 <div className="w-24 h-24 bg-white/10 rounded-2xl flex items-center justify-center">
-                  <svg className="w-12 h-12 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg
+                    className="w-12 h-12 text-white/60"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"

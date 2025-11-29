@@ -4,7 +4,7 @@ import React from "react";
 
 const HeroSection: React.FC = () => {
   return (
-    <section className="relative min-h-screen bg-hero-gradient overflow-hidden">
+    <section className="relative min-h-screen bg-hero-gradient overflow-hidden p-3">
       {/* 배경 장식 요소들 */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* 그라데이션 원형 장식 */}
@@ -72,12 +72,12 @@ const HeroSection: React.FC = () => {
           >
             교육소개
           </a>
-          <a
+          {/* <a
             href="#"
             className="text-gray-700 hover:text-purple-600 transition-colors font-medium"
           >
             커리큘럼
-          </a>
+          </a> */}
           <a
             href="#"
             className="text-gray-700 hover:text-purple-600 transition-colors font-medium"
@@ -87,14 +87,14 @@ const HeroSection: React.FC = () => {
         </div>
 
         {/* CTA 버튼들 */}
-        <div className="flex items-center gap-3">
+        {/* <div className="flex items-center gap-3">
           <button className="px-5 py-2.5 rounded-full border-2 border-gray-800 text-gray-800 font-semibold hover:bg-gray-800 hover:text-white transition-all duration-300">
             모집요강
           </button>
           <button className="px-5 py-2.5 rounded-full bg-gray-900 text-white font-semibold hover:bg-gray-700 transition-all duration-300">
             과정신청
           </button>
-        </div>
+        </div> */}
       </nav>
 
       {/* 히어로 콘텐츠 */}
@@ -130,13 +130,12 @@ const HeroSection: React.FC = () => {
             </div>
 
             {/* CTA 버튼 */}
-            <div className="pt-4">
+            {/* <div className="pt-4">
               <button className="group relative px-10 py-4 bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500 rounded-full text-white font-bold text-lg shadow-button hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden">
                 <span className="relative z-10">지원하기</span>
-                {/* 홀로그램 효과 */}
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
               </button>
-            </div>
+            </div> */}
 
             {/* 모집 정보 */}
             <div className="flex flex-wrap gap-6 pt-4">
@@ -292,7 +291,7 @@ const HeroSection: React.FC = () => {
               </div>
 
               {/* 카드 3: 글로벌 */}
-              <div className="group ml-4 lg:ml-16 p-6 bg-gradient-to-br from-purple-100/90 to-pink-100/90 backdrop-blur-md rounded-2xl shadow-card border border-white/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+              {/* <div className="group ml-4 lg:ml-16 p-6 bg-gradient-to-br from-purple-100/90 to-pink-100/90 backdrop-blur-md rounded-2xl shadow-card border border-white/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                 <div className="flex items-start justify-between">
                   <div>
                     <span className="text-xs font-semibold text-pink-600 bg-pink-100 px-3 py-1 rounded-full">
@@ -338,7 +337,7 @@ const HeroSection: React.FC = () => {
                 <button className="mt-4 w-full py-2.5 bg-gradient-to-r from-pink-500 to-purple-500 text-white font-semibold rounded-xl hover:opacity-90 transition-opacity">
                   자세히 보기
                 </button>
-              </div>
+              </div> */}
             </div>
 
             {/* 플로팅 별 장식 */}
